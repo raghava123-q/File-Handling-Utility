@@ -234,3 +234,6 @@ All file operations are wrapped in `try-catch` blocks to handle `IOException` gr
 ## 📜 License
 
 This project is developed as part of the CodTech IT Solutions internship program.
+
+## Output
+<img width="1527" height="1018" alt="Image" src="https://github.com/user-attachments/assets/c17f0573-75c4-46de-9a5d-a8de9f9a827b" />
